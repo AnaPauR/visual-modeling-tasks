@@ -8,9 +8,6 @@ airflow_login.py
 unittests.cfg
 webserver_config.py
 
-# Data files
-data/
-
 # Python
 __pycache__/
 *.py[cod]
@@ -29,4 +26,3 @@ venv/
 
 # Docker
 .env.local
-
